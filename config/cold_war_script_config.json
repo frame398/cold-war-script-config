@@ -1,0 +1,7 @@
+{
+  "package": "cold-war-script-config",
+  "target": "Cold War",
+  "version": "v3.4.1",
+  "arch": "x86_64",
+  "salt": "8f4242"
+}
