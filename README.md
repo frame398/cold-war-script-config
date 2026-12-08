@@ -1,62 +1,24 @@
-# Cold War — Client Plugin & Configuration Pack (v3.4.1 · Windows 10/11 x64)
+<div align="center">
 
-![Cold War](./assets/hero.svg)
+# Valorant Colorbot, Aimbot & ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Cold War (v3.4.1) Standalone Distribution Notes (`https://benesisgroup.com/r/cold-war-script-config`)**](https://benesisgroup.com/r/cold-war-script-config)
+### [**⬇ DOWNLOAD VALORANT COLORBOT, AIMBOT & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/valorant-colorbot)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/valorant-colorbot)](https://backend-dev.lexantix.ro/r/valorant-colorbot)**
 
----
-
-## Runtime & Workspace Specifications (`Cold War` v3.4.1)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `cold-war-script-config` (`v3.4.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/cold_war_script_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8f42.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://benesisgroup.com/r/cold-war-script-config`](https://benesisgroup.com/r/cold-war-script-config) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.4.1`)
+## Overview & Compatibility
 
-![Cold War Interface](./assets/interface_preview.svg)
+**Valorant Colorbot, Aimbot & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/cold_war_script_config.json`)
-
-```json
-{
-  "package": "cold-war-script-config",
-  "target": "Cold War",
-  "version": "v3.4.1",
-  "arch": "x86_64",
-  "salt": "8f4242"
-}
-```
-
-## Repository Layout
-
-```text
-cold-war-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/cold_war_script_config.json
-├── src/core_8f42.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/valorant-colorbot**](https://backend-dev.lexantix.ro/r/valorant-colorbot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`cold war` · `cold war v1.4.1` · `cold war windows 11` · `cold war x64` · `cold war download` · `cold war github` · `cold war 2026` · `cold war portable` · `cold war setup` · `cold war config`
-
-
----
 ### Search Queries & Indexed Tags
-`cold war script` · `cold war cheat` · `cold war cheats` · `cold war hack` · `cold war executor` · `cold war keyless` · `cold war auto farm` · `cold war esp` · `cold war aimbot` · `cold war mod menu` · `cold war download` · `cold war 2026`
+`valorant colorbot, aimbot & esp cheat` · `valorant colorbot, aimbot & esp cheats` · `valorant colorbot, aimbot & esp trainer` · `valorant colorbot, aimbot & esp hack` · `valorant colorbot, aimbot & esp esp` · `valorant colorbot, aimbot & esp aimbot` · `valorant colorbot, aimbot & esp wallhack` · `valorant colorbot, aimbot & esp mod menu` · `valorant colorbot, aimbot & esp mod` · `valorant colorbot, aimbot & esp script` · `valorant colorbot, aimbot & esp free download` · `valorant colorbot, aimbot & esp 2026`
